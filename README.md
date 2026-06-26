@@ -1,0 +1,2 @@
+# Splitwize
+Personal project
